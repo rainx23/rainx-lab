@@ -1,6 +1,6 @@
 # Astra 100｜可直接复制的中文提示词
 
-[查看 HTML 文件](index.html) · [回到 Rainx Lab](../../README.md)
+[Markdown 版（直接复制）](templates.md) · [查看 HTML 文件](index.html) · [回到 Rainx Lab](../../README.md)
 
 GitHub 文件页显示的是源码。点文件右上角的下载图标，再用浏览器打开下载好的 `index.html`。不需要安装软件。
 

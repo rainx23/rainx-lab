@@ -10,6 +10,10 @@
 
 这份手册有 10 组、100 条模板。打开 [HTML 文件](prompts/astra-100/index.html)，点击右上角的下载图标，用浏览器打开下载好的文件，就能搜索、筛选和复制。
 
+### [Rainx UI 设计取舍](skills/rainx-ui-design/SKILL.md)
+
+换一个项目做 UI 时，沿用已确认的审美取舍，不用重发参考。可加载为 Skill，也可直接复制文末的一句话提示。
+
 ---
 
 [如何收录新内容](CONTRIBUTING.md) · [给接手的 Agent](AGENTS.md)
